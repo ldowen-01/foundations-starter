@@ -1,3 +1,7 @@
+# TASK 1
+#Part 1.1: Welcome Statement (see main)
+
+# Part 1.2: Create a menu for a cafe
 #make inventory of items with dictionary of costs
 cost = {"iced coffee": 4.50, "latte": 3.50 , "hot tea": 2.00, "apple cider": 3.00, "croissant": 1.50, "brownie": 1.50, "bagel": 3.50}
 
@@ -10,11 +14,14 @@ croissant_cost = cost["croissant"]
 brownie_cost = cost["brownie"]
 bagel_cost = cost["bagel"]
 
+# Part 1.3:
+# complete the function money_amt() below
 #empty money inventory
 def money_amt():
     global money
     money = [0]
 
+# Part 1.4: Complete the function "print_menu" below. 
 # function to print the menu with the prices
 def print_menu():
     print ("MENU:")
@@ -26,6 +33,8 @@ def restock(item):
     global menu
     menu.append(item)
 
+# TASK 2:
+# Part 2.1: Complete the function "wallet" below
 # function to get an amount from user and update the wallet 
 def wallet():
     """This function asks for user money amount and updates wallet"""
@@ -38,7 +47,7 @@ def wallet():
     """This function asks user what they would like to buy, user selects an item from the menu,
 the menu inventory is updated."""
     
-    
+# Part 3:  
 def buy():
     """ This function first prints the menu with all of the prices. Then, it asks user to select a menu item,
     if it's within their price range, it prints which one they have selected,
