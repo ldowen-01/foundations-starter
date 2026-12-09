@@ -37,9 +37,8 @@ def buy():
 
 def main ():
     # ADD a Docstring for this function
-    # Part 1.1: Include a Welcome Statement under this line.
     
-    # TO DO: Add your call instead of this line
+    # Part 1.1: Include a Welcome Statement under this line.
     
     # Part 1.3: add a line below to call money_amt
     #the call should provide no arguements
@@ -58,7 +57,6 @@ def main ():
     # TO DO: Add your call instead of this line
 
 
-    
     # Do not modify this final print statement
     print("Thank you for coming and have a nice day!")
 
