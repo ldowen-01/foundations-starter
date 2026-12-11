@@ -30,12 +30,13 @@ def wallet():
     while True:
         money = input("How much would do you have to spend today? (no special symbols needed): ")
     
+        # if user puts in a number, print & break
         if money.isdigit():
         #print how much they have
             print(f"You currently have ${money} dollars!")
             break
             
-    #if user_input is not a number, print error
+        #if user_input is not a number, print error and ask again in loop
         else:
             print("Please enter an amount in number form, no special symbols please")
             continue
