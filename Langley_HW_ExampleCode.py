@@ -19,12 +19,8 @@ def print_menu():
     global menu
     print ("MENU:")
     for Key, value in menu.items():
-        print (f"{Key}: ${value:2f}")
+        print (f"{Key}: ${value:.2f}")
         
-#assign global variable
-def restock(item):
-    global menu
-    menu.append(item)
 
 # TASK 2:
 # Part 2.1: Complete the function "wallet" below
@@ -36,23 +32,14 @@ def wallet():
 
     global money
 
-    money = int(input("How much would do you have to spend today? (no special symbols needed): "))
     
-    while True:
-        money = input("How much would do you have to spend today? (no special symbols needed): ")
+   
+    money = int(input("How much would you like to spend today? (numbers only, no special symbols needed): "))
     
-        # if user puts in a number, print & break
-        if money.isdigit():
         #print how much they have
-            print(f"You currently have ${money} dollars!")
-            break
+    print(f"You currently have ${money} dollars!")
             
-        #if user_input is not a number, print error and ask again in loop
-        else:
-            print("Please enter an amount in number form, no special symbols please")
-            continue
-    
-    
+            
 
 # Part 3:  Complete the function "buy" below
 def buy():
@@ -65,11 +52,16 @@ def buy():
     global money
     global menu
     
+    
+    #Check that money amount is impacted by what is bought :
+    #print(f"{user_input} costs {menu[user_input]} and you have {money}")
+    #fix the formatting here and make sure user can still buy items
+    #print(f"You currently have {money} dollars left to spend.")
 
     while True:
     #ask user what they would like to buy
 
-        user_input = input("What would you like to buy? (q to quit): ")
+        user_input = input("What would you like to buy? Please select one item. (q to quit): ")
         
         #q = exit
         if user_input == "q":
@@ -82,9 +74,7 @@ def buy():
         
         #check if item is in stock
         if user_input in menu.keys():
-            #remove item from the menu inventory
-            #remove.user_input
-            print(f"{user_input} costs {menu[user_input]} and you have {money}")
+            
             #if user's wallet amt is enough to buy item:
             if (money >= menu[user_input]):
 
@@ -92,54 +82,24 @@ def buy():
                 #menu.remove(user_input)
                 #remainig balace is money minus the amount pertaining to the item the user selected
                 money -= menu[user_input]
-                continue
+                print(f"You currently have {money} dollars left to spend.")
+
                 
             elif (money <= menu[user_input]):
                 print("Transaction Declined")
-
-        
-        #print the remaining inventory of the menu with the items removed 
-
-    #fix the formatting here and make sure user can still buy items
-    print(f"You currently have {money} dollars left to spend.")
-    user_input = input("Would you like to purchase anything else? (q to quit): ")
-    if user_input == "q":
-        print("Have a nice day!")
-
-    user_input = input("What would you like to buy? (q to quit): ")
-
-    while (user_input != "q" and user_input in cost.keys()):
-        
-        #check if item is in stock
-        if (user_input in cost.keys()):
-            #remove item from the menu inventory
-            #remove.user_input
-            
-            #if user's wallet amt is enough to buy item:
-            if (money >= cost[item]):
-                print(f"Here is your {user_input}! Enjoy!")
-                 
-                #remainig balace is money minus the amount pertaining to the item the user selected
-                money -= cost[item]
-                
-            elif (money <= cost[item]):
-                print("Transaction Declined")
-
-        #if item is already selected or out of stock, 
-            else:
-                print(f"So sorry, we are currently out of {user_input}")
-                print(f"Come back tomorrow and we'll have your order ready")
-        
-        #print the remaining inventory of the menu with the items removed 
-    print(f"Remaining inventory: {menu}\n")
-        
-
-    #fix the formatting here and make sure user can still buy items
-    print(f"You currently have {money} dollars left to spend.")
-    user_input = input("What would you like to buy next? (q to quit): ")
+                break
 
     
-    
+    while True:
+        user_input = input("Would you like to purchase anything else? (yes/no): ")
+        
+        if user_input == "no":
+            print("Have a nice day!")
+            break
+        
+        else:
+            return buy()
+   
     
 def main():
     #welcome statement here
