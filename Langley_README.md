@@ -10,12 +10,12 @@ The main goal is to code a way for a user to “buy” items from an inventory o
 Skill: This homework focuses on for and while loops.
 
 For this homework, you need to complete 6 tasks:
- 1. Create a welcome statement in main and update function calls
+ 1. Create a welcome statement in `main` and update function calls
  2. Create a menu for a cafe or restaurant
- 3. Fill out the money_amt function
- 4. Fill out the print_menu function
- 5. Fill out the wallet function
- 6. Fill out the buy function
+ 3. Fill out the `money_amt` function
+ 4. Fill out the `print_menu` function
+ 5. Fill out the `wallet` function
+ 6. Fill out the `buy` function
 
 So you understand what the result could look like:
 
