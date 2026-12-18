@@ -1,4 +1,4 @@
-# Homework Assignment: Loops!
+# Homework Assignment: Nested Loops!
 
 # Objective:
 The objective of this homework is to create a store/cafe/restaurant! 
@@ -57,7 +57,7 @@ using 'continue' will skip what is not executed in the body of th eloop and imme
 ## Complete the six functions described below. The provided `main()` calls them in order. 
 
 ## Part 1: welcome
-Create a welcome statement in main. Hint: Put in main!
+Create a welcome statement in `main`. Call all other functions there too! 
 
 ## Part 2: menu
 Create an inventory for a store. Create a variable and store each item within the list (or dictionary).
