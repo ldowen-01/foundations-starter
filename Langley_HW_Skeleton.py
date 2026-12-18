@@ -1,64 +1,54 @@
 
-# TASK 1: Set up shop menu and prices
+#Homework: Loops!
 
-# Part 1.1: Welcome Statement (see main)
+# Part 1: Welcome Statement (see main)
 
-# Part 1.2: Create a menu for a cafe
+# Part 2: Create a menu for a cafe/restaurant
 
-# Part 1.3:
-# complete the function money_amt() below
+# Part 3:Complete the function money_amt() below.
 def money_amt():
     # ADD a Docstring for this function
     #We want to have a way to ask the user for the amount of money they would like to spend,
     #but first we should create a location to store that amount
     #hint: make a global inventory
     
-# Part 1.4: Complete the function "print_menu" below. 
+# Part 4: Complete the function "print_menu" below. 
 def print_menu():
     # ADD a Docstring for this function
-    # Print the Menu with the prices
+    # Print the Menu with the items and prices
     # the pass shown below is a placeholder to make sure this runs
     # TODO: complete the function instead of the line shown below
     pass
 
-# TASK 2: Complete the function "wallet" below
+# Part 5: Complete the function "wallet" below.
 def wallet():
     # ADD a Docstring for this function
     # the pass shown below is a placeholder to make sure this runs
     # TODO: complete the function instead of the line shown below
+    #ask user for amount of money they have, store that in global money 
+
     pass
     
-# TASK 3: Complete the function "buy" below
+# Part 6: Complete the function "buy" below.
 def buy():
     # ADD a Docstring for this function
     # the pass shown below is a placeholder to make sure this runs
     # TODO: complete the function instead of the line shown below
     pass
 
+# see Part 1 in READ_ME
 def main ():
     # ADD a Docstring for this function
     
-    # Part 1.1: Include a Welcome Statement under this line.
+    # Part 1: Include a Welcome Statement under this line.
     
-    # Part 1.3: add a line below to call money_amt
-    #the call should provide no arguements
-    # TO DO: Add your call instead of this line
-    
-    # Part 1.4: add a line below to call print_menu
-    #the call should provide no arguements
-    # TO DO: Add your call instead of this line
+    # Parts 2-6: Call functions below
+    #Hint: Should any of the calls provide any arguments?
+    money_amt()
+    print_menu()
+    wallet()
+    buy()
 
-    # Part 2: add a line below to call wallet
-    #the call should provide no arguements
-    # TO DO: Add your call instead of this line
-
-    # Part 3: add a line below to call buy
-    #the call should provide no arguements
-    # TO DO: Add your call instead of this line
-
-
-    # Do not modify this final print statement
-    print("Thank you for coming and have a nice day!")
 
 # Do not modify these two lines
 if __name__ == "__main__":
