@@ -43,6 +43,7 @@ Have a nice day!
 ```
 
 # Remember these?
+
 ## global variables 
 using global variables turns them from local into global variables meaning that they are visible to to all functions and a member of the global context.
 
@@ -82,14 +83,15 @@ This function is where the user can select items to “buy” from the menu. Hin
 
 This loop is meant to check four conditions:
 
-1. If the user inputs q, then keep on going to the next tk (hint: continue or break?)
+1. If the user inputs q, then keep on going to the next line (hint: continue or break?)
 2. If what the user inputs is not on the menu, then the function should print: `Sorry, we do not serve that here.`
 3. If what the user inputs is on the menu, check two things:
    * If the user has enough money to buy the item, print `Here is your ___! Enjoy!`. Make sure that a user’s balance changes based on what they have spent and have the function print what they have left to spend.
    * If the user does not have enough money, print error message: “Transaction Declined”, then move on to the next
 
-4. Additional: Ask user if they would like to purchase anything else
-If the answer is no, print `Have a nice day!`, if the answer is no, go back to the original message at the top of the buy function.
+4. Additional: Ask user if they would like to purchase anything else.
+* If the answer is no, print `Have a nice day!`
+* If the answer is yes, go back to the original message at the top of the buy function and repeat
 
 # Output Examples
 ### A) Normal order: $10, latte, brownie, q, no
