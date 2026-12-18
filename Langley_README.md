@@ -7,7 +7,7 @@ This could be done in many different ways: For example, have the user select ite
 Another way could be to ask a user for a starting amount of money and subtract prices as you go. There are many ways to do this! 
 The main goal is to code a way for a user to “buy” items from an inventory of priced items. 
 
-Skill: This homework focuses on for and while loops.
+## Skill: This homework focuses on `for` and `while` loops.
 
 For this homework, you need to complete 6 tasks:
  1. Create a welcome statement in `main` and update function calls
@@ -56,7 +56,7 @@ using 'continue' will skip what is not executed in the body of th eloop and imme
 
 ## Complete the six functions described below. The provided `main()` calls them in order. 
 
-## Part 1: Welcome
+## Part 1: welcome
 Create a welcome statement in main. Hint: Put in main!
 
 ## Part 2: menu
@@ -197,5 +197,20 @@ Would you like to purchase anything else? (yes/no): no
 Have a nice day!
 ```
 
+## Learning Outcomes & Misconceptions: 
+
+### Learning Outcomes:Nested Loops
+
+For this homework assignment, nested loops are the main theme. By using both `for` or `while` loops, students can create and operate a cafe/restaurant that has an inventory of buyable items. They must write code that allows the user to “buy” items from the store. They must come up with a way to update the inventory of items as well as update the user’s wallet/remaining balance.
+
+Aside from loops, students will also practice skills like using keywords like `break` and `continue`, using global variables, implementing fancy print, and using a dictionary.
+
+### Misconceptions: 
+
+* **Having the correct indentations** seems be a common mistake when working with  `for` or `while` loops. Here, students are tasked with using loops that check different conditions. They will be using `While True`, `if`, `elif`, and `else`, which all require the proper indentation to work. 
+  
+* **Understanding the difference between `for` or `while` loops** seems to be another common struggle that this homework addresses. `for` loops are used a specific number of times, usually determined by a range or set of things. `while` loops run until it reaches a set condition.
+  
+* **Misunderstanding how `break` and `continue` work within a loop** is another common mistake too. Students will need to use both in order to run the cafe smoothly. This also pertains to indentation, students usually understand what `break` and `continue` do, but using them effectively with the correct indentation can be a challenge. 
 
 
