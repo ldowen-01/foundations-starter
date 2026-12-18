@@ -199,17 +199,17 @@ Have a nice day!
 
 ## Learning Outcomes & Misconceptions: 
 
-### Learning Outcomes:Nested Loops
+### Learning Outcomes: Nested Loops
 
 For this homework assignment, nested loops are the main theme. By using both `for` or `while` loops, students can create and operate a cafe/restaurant that has an inventory of buyable items. They must write code that allows the user to “buy” items from the store. They must come up with a way to update the inventory of items as well as update the user’s wallet/remaining balance.
 
-Aside from loops, students will also practice skills like using keywords like `break` and `continue`, using global variables, implementing fancy print, and using a dictionary.
+Aside from loops, students will also practice skills like using keywords `break` and `continue`, using global variables, implementing fancy print, and using a dictionary.
 
 ### Misconceptions: 
 
 * **Having the correct indentations** seems be a common mistake when working with  `for` or `while` loops. Here, students are tasked with using loops that check different conditions. They will be using `While True`, `if`, `elif`, and `else`, which all require the proper indentation to work. 
   
-* **Understanding the difference between `for` or `while` loops** seems to be another common struggle that this homework addresses. `for` loops are used a specific number of times, usually determined by a range or set of things. `while` loops run until it reaches a set condition.
+* **Understanding the difference between `for` or `while` loops** is another common struggle that this homework addresses. `for` loops are used a specific number of times, usually determined by a range or set of things. `while` loops run until it reaches a set condition.
   
 * **Misunderstanding how `break` and `continue` work within a loop** is another common mistake too. Students will need to use both in order to run the cafe smoothly. This also pertains to indentation, students usually understand what `break` and `continue` do, but using them effectively with the correct indentation can be a challenge. 
 
