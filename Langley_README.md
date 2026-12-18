@@ -9,7 +9,7 @@ The main goal is to code a way for a user to “buy” items from an inventory o
 
 Skill: This homework focuses on for and while loops.
 
-For this homework, you need to complete tk tasks:
+For this homework, you need to complete 6 tasks:
  1. Create a welcome statement in main and update function calls
  2. Create a menu for a cafe or restaurant
  3. Fill out the money_amt function
@@ -19,7 +19,7 @@ For this homework, you need to complete tk tasks:
 
 So you understand what the result could look like:
 
-'''
+```
 Welcome to Langley's Coffee Shop!
 MENU:
 iced coffee: $4.50
@@ -40,9 +40,7 @@ You currently have 4.0 dollars left to spend.
 What would you like to buy? Please select one item. (q to quit): q
 Would you like to purchase anything else? (yes/no): no
 Have a nice day!
-'''
-
-Complete the five functions described below. The provided main() calls them in order. 
+```
 
 # Remember these?
 ## global variables 
@@ -54,6 +52,9 @@ using 'break' within a loop will terminate the loop and the execution will just 
 ## 'continue' 
 using 'continue' will skip what is not executed in the body of th eloop and immediately skip to the next iteration of the loop and jump to the top again If continue is used inside a for loop, it will jump to the next iteration 
 
+
+## Complete the six functions described below. The provided main() calls them in order. 
+
 ## Part 1: Welcome
 Create a welcome statement in main. Hint: Put in main!
 
@@ -61,17 +62,17 @@ Create a welcome statement in main. Hint: Put in main!
 Create an inventory for a store. Create a variable and store each item within the list (or dictionary).
 Assign prices to each item in the list by using the format:
 
-'"item": 0.00'
+`"item": 0.00`
 
 ## Part 3: money_amt
-This function serves as a space to store a value (money in this case). Make sure to assign money as a global variable. For now, the amount should be set at 0. Your code should allow this value to be updated later by user_input.
+This function serves as a space to store a value (money in this case). Make sure to assign money as a global variable. For now, the amount should be set at `0`. Your code should allow this value to be updated later by user_input.
 
 ## Part 4: print_menu
 Here, we want to print a menu so that the user can see both the items on the menu and what they cost. A loop can be used to print the menu and show the prices using fancy print. 
 Hint: menu should also be a global variable
 
 ## Part 5: wallet
-This function serves as a place that uses the 'global money' and updates it based on the amount the user inputs.
+This function serves as a place that uses the `global money` and updates it based on the amount the user inputs.
 First, ask the user how much they would like to spend.
 Then, print how much money they currently have.
 If the global variable money is being used, the value of money should have changed to be the amount the user put in. 
@@ -82,18 +83,18 @@ This function is where the user can select items to “buy” from the menu. Hin
 This loop is meant to check four conditions:
 
 1. If the user inputs q, then keep on going to the next tk (hint: continue or break?)
-2. If what the user inputs is not on the menu, then the function should print: “Sorry, we do not serve that here.”
+2. If what the user inputs is not on the menu, then the function should print: `Sorry, we do not serve that here.`
 3. If what the user inputs is on the menu, check two things:
-   a.  If the user has enough money to buy the item, print “Here is your ___! Enjoy!”. Make sure that a user’s balance changes based on what they have spent and have the function print what they have left to spend.
+   a.  If the user has enough money to buy the item, print `Here is your ___! Enjoy!`. Make sure that a user’s balance changes based on what they have spent and have the function print what they have left to spend.
    b. If the user does not have enough money, print error message: “Transaction Declined”, then move on to the next
 
 4. Additional: Ask user if they would like to purchase anything else
-If the answer is no, print “Have a nice day!”, if the answer is no, go back to the original message at the top of the buy function.
+If the answer is no, print `Have a nice day!`, if the answer is no, go back to the original message at the top of the buy function.
 
 # Output Examples
-## A) Normal order: $10, latte, brownie, q, no
+### A) Normal order: $10, latte, brownie, q, no
 
-'''
+```
 Welcome to Langley's Coffee Shop!
 MENU:
 iced coffee: $4.50
@@ -114,10 +115,10 @@ You currently have 5.0 dollars left to spend.
 What would you like to buy? Please select one item. (q to quit): q
 Would you like to purchase anything else? (yes/no): no
 Have a nice day!
-'''
+```
 
-## B) Don’t have item: $10, cookie, iced coffee, q, no
-'''
+### B) Don’t have item: $10, cookie, iced coffee, q, no
+```
 Welcome to Langley's Coffee Shop!
 MENU:
 iced coffee: $4.50
@@ -137,11 +138,11 @@ You currently have 5.5 dollars left to spend.
 What would you like to buy? Please select one item. (q to quit): q
 Would you like to purchase anything else? (yes/no): no
 Have a nice day!
-'''
+```
 
-## C) Not enough money: $6, apple cider, iced coffee, yes, hot tea, q, no
+### C) Not enough money: $6, apple cider, iced coffee, yes, hot tea, q, no
 
-'''
+```
 Welcome to Langley's Coffee Shop!
 MENU:
 iced coffee: $4.50
@@ -165,11 +166,11 @@ You currently have 1.0 dollars left to spend.
 What would you like to buy? Please select one item. (q to quit): q
 Would you like to purchase anything else? (yes/no): no
 Have a nice day!
-'''
+```
 
-## D) Done with order but changed mind: $10, bagel, q, yes, hot tea, q, no
+### D) Done with order but changed mind: $10, bagel, q, yes, hot tea, q, no
 
-'''
+```
 Welcome to Langley's Coffee Shop!
 MENU:
 iced coffee: $4.50
@@ -192,7 +193,7 @@ You currently have 4.5 dollars left to spend.
 What would you like to buy? Please select one item. (q to quit): q
 Would you like to purchase anything else? (yes/no): no
 Have a nice day!
-'''
+```
 
 
 
