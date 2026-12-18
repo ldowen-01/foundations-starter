@@ -22,8 +22,7 @@ def print_menu():
         print (f"{Key}: ${value:.2f}")
         
 
-# TASK 2:
-# Part 2.1: Complete the function "wallet" below
+# TASK 2: Complete the function "wallet" below
 
 # function to get an amount from user and update the wallet 
 def wallet():
@@ -40,11 +39,10 @@ def wallet():
             
             
 
-# Part 3:  Complete the function "buy" below
+# TASK 3:  Complete the function "buy" below
 def buy():
-    """ This function first prints the menu with all of the prices. Then, it asks user to select a menu item,
-    if it's within their price range, it prints which one they have selected,
-    and updates the menu inventory by removing it. If they don't have enough money, then it prints error message.
+    """ This function asks user to select a menu item,
+    if it's within their price range, it prints which one they have selected. If they don't have enough money, then it prints error message.
     Additionally, money is updated based on the menu of the item by subtracting the price from money amoutn established by user in wallet function"""
     
     #global variables
