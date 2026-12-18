@@ -28,12 +28,11 @@ def print_menu():
 # function to get an amount from user and update the wallet 
 def wallet():
     """This function asks for user money amount and updates wallet"""
-    #ask user for amoutj of money they have, store that in money index
+    #ask user for amount of money they have, store that in global money 
 
     global money
 
-    
-   
+       
     money = int(input("How much would you like to spend today? (numbers only, no special symbols needed): "))
     
         #print how much they have
