@@ -46,14 +46,14 @@ Have a nice day!
 ## global variables 
 using global variables turns them from local into global variables meaning that they are visible to to all functions and a member of the global context.
 
-## 'break'  
+## `break`  
 using 'break' within a loop will terminate the loop and the execution will just continue onto the next line of code
 
-## 'continue' 
+## `continue` 
 using 'continue' will skip what is not executed in the body of th eloop and immediately skip to the next iteration of the loop and jump to the top again If continue is used inside a for loop, it will jump to the next iteration 
 
 
-## Complete the six functions described below. The provided main() calls them in order. 
+## Complete the six functions described below. The provided `main()` calls them in order. 
 
 ## Part 1: Welcome
 Create a welcome statement in main. Hint: Put in main!
@@ -69,7 +69,7 @@ This function serves as a space to store a value (money in this case). Make sure
 
 ## Part 4: print_menu
 Here, we want to print a menu so that the user can see both the items on the menu and what they cost. A loop can be used to print the menu and show the prices using fancy print. 
-Hint: menu should also be a global variable
+Hint: `menu` should also be a global variable
 
 ## Part 5: wallet
 This function serves as a place that uses the `global money` and updates it based on the amount the user inputs.
