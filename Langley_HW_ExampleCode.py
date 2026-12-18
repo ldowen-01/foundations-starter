@@ -1,19 +1,19 @@
-# TASK 1
-#Part 1.1: Welcome Statement (see main)
+
+#Part 1: Welcome Statement (see main)
 
 
-# Part 1.2: Create a menu for a cafe
+# Part 2: Create a menu for a cafe
 #make inventory of items with dictionary of menus
 menu = {"iced coffee": 4.50, "latte": 3.50 , "hot tea": 2.00, "apple cider": 3.00, "croissant": 1.50, "brownie": 1.50, "bagel": 3.50}
 
-# Part 1.3:
+# Part 3:
 # complete the function money_amt() below
 #empty money inventory
 def money_amt():
     global money
     money = [0]
 
-# Part 1.4: Complete the function "print_menu" below. 
+# Part 4: Complete the function "print_menu" below. 
 # function to print the menu with the prices
 def print_menu():
     global menu
@@ -22,7 +22,7 @@ def print_menu():
         print (f"{Key}: ${value:.2f}")
         
 
-# TASK 2: Complete the function "wallet" below
+# Part 5: Complete the function "wallet" below
 
 # function to get an amount from user and update the wallet 
 def wallet():
@@ -39,7 +39,7 @@ def wallet():
             
             
 
-# TASK 3:  Complete the function "buy" below
+# Part 6:  Complete the function "buy" below
 def buy():
     """ This function asks user to select a menu item,
     if it's within their price range, it prints which one they have selected. If they don't have enough money, then it prints error message.
@@ -60,7 +60,7 @@ def buy():
 
         user_input = input("What would you like to buy? Please select one item. (q to quit): ")
         
-        #q = exit
+        #q = break 
         if user_input == "q":
             break
         
@@ -76,7 +76,6 @@ def buy():
             if (money >= menu[user_input]):
 
                 print(f"Here is your {user_input}! Enjoy!")
-                #menu.remove(user_input)
                 #remainig balace is money minus the amount pertaining to the item the user selected
                 money -= menu[user_input]
                 print(f"You currently have {money} dollars left to spend.")
