@@ -58,7 +58,7 @@ using 'continue' will skip what is not executed in the body of th eloop and imme
 ## Part 1: Welcome
 Create a welcome statement in main. Hint: Put in main!
 
-## Part 2
+## Part 2: menu
 Create an inventory for a store. Create a variable and store each item within the list (or dictionary).
 Assign prices to each item in the list by using the format:
 
@@ -85,8 +85,8 @@ This loop is meant to check four conditions:
 1. If the user inputs q, then keep on going to the next tk (hint: continue or break?)
 2. If what the user inputs is not on the menu, then the function should print: `Sorry, we do not serve that here.`
 3. If what the user inputs is on the menu, check two things:
-   a.  If the user has enough money to buy the item, print `Here is your ___! Enjoy!`. Make sure that a user’s balance changes based on what they have spent and have the function print what they have left to spend.
-   b. If the user does not have enough money, print error message: “Transaction Declined”, then move on to the next
+   * If the user has enough money to buy the item, print `Here is your ___! Enjoy!`. Make sure that a user’s balance changes based on what they have spent and have the function print what they have left to spend.
+   * If the user does not have enough money, print error message: “Transaction Declined”, then move on to the next
 
 4. Additional: Ask user if they would like to purchase anything else
 If the answer is no, print `Have a nice day!`, if the answer is no, go back to the original message at the top of the buy function.
