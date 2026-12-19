@@ -207,10 +207,10 @@ Aside from loops, students will also practice skills like using keywords `break`
 
 ### Misconceptions: 
 
-* **Having the correct indentations** seems be a common mistake when working with  `for` or `while` loops. Here, students are tasked with using loops that check different conditions. They will be using `While True`, `if`, `elif`, and `else`, which all require the proper indentation to work. 
+* <ins> Having the correct indentations</ins> seems be a common mistake when working with  `for` or `while` loops. Here, students are tasked with using loops that check different conditions. They will be using `While True`, `if`, `elif`, and `else`, which all require the proper indentation to work. 
   
-* **Understanding the difference between `for` or `while` loops** is another common struggle that this homework addresses. `for` loops are used a specific number of times, usually determined by a range or set of things. `while` loops run until it reaches a set condition.
+* <ins> Understanding the difference between `for` or `while` loops</ins> is another common struggle that this homework addresses. `for` loops are used a specific number of times, usually determined by a range or set of things. `while` loops run until it reaches a set condition.
   
-* **Misunderstanding how `break` and `continue` work within a loop** is another common mistake too. Students will need to use both in order to run the cafe smoothly. This also pertains to indentation, students usually understand what `break` and `continue` do, but using them effectively with the correct indentation can be a challenge. 
+* <ins>Misunderstanding how `break` and `continue` work within a loop</ins> is another common mistake too. Students will need to use both in order to run the cafe smoothly. This also pertains to indentation, students usually understand what `break` and `continue` do, but using them effectively with the correct indentation can be a challenge. 
 
 
