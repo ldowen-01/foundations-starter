@@ -48,10 +48,10 @@ Have a nice day!
 using global variables turns them from local into global variables meaning that they are visible to to all functions and a member of the global context.
 
 ## `break`  
-using 'break' within a loop will terminate the loop and the execution will just continue onto the next line of code
+using `break` within a loop will terminate the loop and the execution will just continue onto the next line of code
 
 ## `continue` 
-using 'continue' will skip what is not executed in the body of th eloop and immediately skip to the next iteration of the loop and jump to the top again If continue is used inside a for loop, it will jump to the next iteration 
+using `continue` will skip what is not executed in the body of th eloop and immediately skip to the next iteration of the loop and jump to the top again If continue is used inside a for loop, it will jump to the next iteration 
 
 
 ## Complete the six functions described below. The provided `main()` calls them in order. 
