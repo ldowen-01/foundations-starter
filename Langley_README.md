@@ -216,7 +216,7 @@ Aside from loops, students will also practice skills like using keywords `break`
 
 # In-Class Activity
 
-### Find all materials in Final Instructor Guide pdf
+### Find all materials in Final Instructor Guide pdf on main page
 
 ## In-Class Activity Learning Outcomes & Misconceptions: 
 
