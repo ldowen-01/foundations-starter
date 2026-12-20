@@ -10,12 +10,16 @@ menu = {"iced coffee": 4.50, "latte": 3.50 , "hot tea": 2.00, "apple cider": 3.0
 # complete the function money_amt() below
 #empty money inventory
 def money_amt():
+    """This function is an empty inventory for a user's money
+    that can be updated later based on user_input. money is also a gloabl variable"""
     global money
     money = [0]
 
 # Part 4: Complete the function "print_menu" below. 
 # function to print the menu with the prices
 def print_menu():
+    """This function assigns menu to a global variable. It also prints the Menu with
+    both the items and their prices"""
     global menu
     print ("MENU:")
     for Key, value in menu.items():
@@ -41,9 +45,10 @@ def wallet():
 
 # Part 6:  Complete the function "buy" below
 def buy():
-    """ This function asks user to select a menu item,
-    if it's within their price range, it prints which one they have selected. If they don't have enough money, then it prints error message.
-    Additionally, money is updated based on the menu of the item by subtracting the price from money amoutn established by user in wallet function"""
+    """ This function asks user to select a menu item. If it's within their price range,
+    it prints which one they have selected. If they don't have enough money, then it prints error message.
+    Additionally, money is updated based on the menu of the item by subtracting the price from money
+    amount established by user in wallet function"""
     
     #global variables
     global money
@@ -98,6 +103,8 @@ def buy():
    
     
 def main():
+    """This function calls all other functions above"""
+    
     #welcome statement here
     print("Welcome to Langley's Coffee Shop!")
     
