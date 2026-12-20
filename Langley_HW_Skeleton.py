@@ -1,5 +1,5 @@
 
-#Homework: Loops!
+#Homework: Nested Loops!
 
 # Part 1: Welcome Statement (see main)
 
@@ -10,7 +10,9 @@ def money_amt():
     # ADD a Docstring for this function
     #We want to have a way to ask the user for the amount of money they would like to spend,
     #but first we should create a location to store that amount
+    # the pass shown below is a placeholder to make sure this runs
     #hint: make a global inventory
+    pass
     
 # Part 4: Complete the function "print_menu" below. 
 def print_menu():
@@ -26,7 +28,6 @@ def wallet():
     # the pass shown below is a placeholder to make sure this runs
     # TODO: complete the function instead of the line shown below
     #ask user for amount of money they have, store that in global money 
-
     pass
     
 # Part 6: Complete the function "buy" below.
