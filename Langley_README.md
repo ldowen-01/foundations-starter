@@ -223,8 +223,8 @@ Aside from loops, students will also practice skills like using keywords `break`
 In this in-class activity, students will get to play around with different types of string methods. Overall, the activity introduces different string methods and their uses. The activity is a set of different examples in python tutor that allow students to edit and work with different string methods. The examples will also allow students to see and identify some common misconceptions about strings. 
 
 **Common mistakes:**
-* “Strings can be changed.” This is false, strings are immutable. This means that when anything is done to a string (like append, concatenate, strip, etc) a new string is created.
-* “Strings start at index 1.” This is false, the index of a string always starts at index 0. The length of a sting always includes spaces and special characters. 
+* “Strings can be changed.” This is false, strings are <ins>immutable</ins>. This means that when anything is done to a string (like append, concatenate, strip, etc) a new string is created.
+* “Strings start at index 1.” This is false, the index of a string always starts at index <ins>0</ins>. The length of a sting always includes spaces and special characters. 
 
 
 
