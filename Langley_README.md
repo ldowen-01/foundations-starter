@@ -197,7 +197,7 @@ Would you like to purchase anything else? (yes/no): no
 Have a nice day!
 ```
 
-## Learning Outcomes & Misconceptions: 
+## Homework Learning Outcomes & Misconceptions: 
 
 ### Learning Outcomes: Nested Loops
 
@@ -212,5 +212,21 @@ Aside from loops, students will also practice skills like using keywords `break`
 * <ins> Understanding the difference between `for` or `while` loops</ins> is another common struggle that this homework addresses. `for` loops are used a specific number of times, usually determined by a range or set of things. `while` loops run until it reaches a set condition.
   
 * <ins>Misunderstanding how `break` and `continue` work within a loop</ins> is another common mistake too. Students will need to use both in order to run the cafe smoothly. This also pertains to indentation, students usually understand what `break` and `continue` do, but using them effectively with the correct indentation can be a challenge. 
+
+
+# In-Class Activity
+
+### Find all materials in Final Instructor Guide pdf
+
+## In-Class Activity Learning Outcomes & Misconceptions: 
+
+In this in-class activity, students will get to play around with different types of string methods. Overall, the activity introduces different string methods and their uses. The activity is a set of different examples in python tutor that allow students to edit and work with different string methods. The examples will also allow students to see and identify some common misconceptions about strings. 
+
+**Common mistakes:**
+* “Strings can be changed.” This is false, strings are immutable. This means that when anything is done to a string (like append, concatenate, strip, etc) a new string is created.
+* “Strings start at index 1.” This is false, the index of a string always starts at index 0. The length of a sting always includes spaces and special characters. 
+
+
+
 
 
