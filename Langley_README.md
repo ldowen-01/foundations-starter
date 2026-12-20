@@ -48,10 +48,10 @@ Have a nice day!
 using global variables turns them from local into global variables meaning that they are visible to to all functions and a member of the global context.
 
 ## `break`  
-using 'break' within a loop will terminate the loop and the execution will just continue onto the next line of code
+using `break` within a loop will terminate the loop and the execution will just continue onto the next line of code
 
 ## `continue` 
-using 'continue' will skip what is not executed in the body of th eloop and immediately skip to the next iteration of the loop and jump to the top again If continue is used inside a for loop, it will jump to the next iteration 
+using `continue` will skip what is not executed in the body of th eloop and immediately skip to the next iteration of the loop and jump to the top again If continue is used inside a for loop, it will jump to the next iteration 
 
 
 ## Complete the six functions described below. The provided `main()` calls them in order. 
@@ -197,7 +197,7 @@ Would you like to purchase anything else? (yes/no): no
 Have a nice day!
 ```
 
-## Learning Outcomes & Misconceptions: 
+## Homework Learning Outcomes & Misconceptions: 
 
 ### Learning Outcomes: Nested Loops
 
@@ -207,10 +207,26 @@ Aside from loops, students will also practice skills like using keywords `break`
 
 ### Misconceptions: 
 
-* **Having the correct indentations** seems be a common mistake when working with  `for` or `while` loops. Here, students are tasked with using loops that check different conditions. They will be using `While True`, `if`, `elif`, and `else`, which all require the proper indentation to work. 
+* <ins> Having the correct indentations</ins> seems be a common mistake when working with  `for` or `while` loops. Here, students are tasked with using loops that check different conditions. They will be using `While True`, `if`, `elif`, and `else`, which all require the proper indentation to work. 
   
-* **Understanding the difference between `for` or `while` loops** is another common struggle that this homework addresses. `for` loops are used a specific number of times, usually determined by a range or set of things. `while` loops run until it reaches a set condition.
+* <ins> Understanding the difference between `for` or `while` loops</ins> is another common struggle that this homework addresses. `for` loops are used a specific number of times, usually determined by a range or set of things. `while` loops run until it reaches a set condition.
   
-* **Misunderstanding how `break` and `continue` work within a loop** is another common mistake too. Students will need to use both in order to run the cafe smoothly. This also pertains to indentation, students usually understand what `break` and `continue` do, but using them effectively with the correct indentation can be a challenge. 
+* <ins>Misunderstanding how `break` and `continue` work within a loop</ins> is another common mistake too. Students will need to use both in order to run the cafe smoothly. This also pertains to indentation, students usually understand what `break` and `continue` do, but using them effectively with the correct indentation can be a challenge. 
+
+
+# In-Class Activity
+
+### Find all materials in Final Instructor Guide pdf
+
+## In-Class Activity Learning Outcomes & Misconceptions: 
+
+In this in-class activity, students will get to play around with different types of string methods. Overall, the activity introduces different string methods and their uses. The activity is a set of different examples in python tutor that allow students to edit and work with different string methods. The examples will also allow students to see and identify some common misconceptions about strings. 
+
+**Common mistakes:**
+* “Strings can be changed.” This is false, strings are immutable. This means that when anything is done to a string (like append, concatenate, strip, etc) a new string is created.
+* “Strings start at index 1.” This is false, the index of a string always starts at index 0. The length of a sting always includes spaces and special characters. 
+
+
+
 
 
